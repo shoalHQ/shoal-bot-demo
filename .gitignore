@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# Build outputs
+node_modules/
+build/
+ios/build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcresult
+
+# XcodeGen generated project (regenerate with `xcodegen generate`)
+ios/ShoalBot.xcodeproj/
+
+# Android / Gradle
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+
+# IDE / Editors
+.vscode/
+.idea/

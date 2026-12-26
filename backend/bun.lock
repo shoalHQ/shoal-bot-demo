@@ -1,0 +1,18 @@
+{
+  "lockfileVersion": 1,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "shoal-bot-backend",
+      "dependencies": {
+        "@cartesia/cartesia-js": "^6.3.1",
+        "@useshoal/sdk": "^0.3.10",
+      },
+    },
+  },
+  "packages": {
+    "@cartesia/cartesia-js": ["@cartesia/cartesia-js@6.3.1", "", { "peerDependencies": { "ws": "^8.18.0" }, "optionalPeers": ["ws"] }, "sha512-4DYpPMvlC857EIj1FVUYJpbybDc6z6ZRHuPdGgU/yeqKirsQvQ/NVZAfxG2S+0mphc619ZFhK9BsVW9FQ1zRFg=="],
+
+    "@useshoal/sdk": ["@useshoal/sdk@0.3.10", "", {}, "sha512-3cUMHbsja5gMJLp/8s30aJ6tTJl5BLFqTn20UUKRah1enmq394meOTXTVq3SjWL08NqGrUFCt42HMAnVpceMMA=="],
+  }
+}
